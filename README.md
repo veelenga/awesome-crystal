@@ -550,6 +550,7 @@ described in [RFC 8032]
  * [google](https://github.com/PlaceOS/google) - Google API wrapper
  * [host_meta](https://github.com/toddsundsted/host_meta) - A Web Host Metadata (https://tools.ietf.org/html/rfc6415) client
  * [kube-client.cr](https://github.com/spoved/kube-client.cr) - Kubernetes API Client
+ * [luroa-cr](https://github.com/ck1387/luroa-cr) - Crystal client and 4K DPI / native-audio media spec toolkit for dual-engine AI image and video generation
  * [mixpanel-crystal](https://github.com/petoem/mixpanel-crystal) - A library for sending events to Mixpanel
  * [mollie.cr](https://github.com/wout/mollie.cr) - [Mollie](https://www.mollie.com/en/) Payments API wrapper (Creditcard, PayPal, Apple Pay, Sofort, Klarna, ...)
  * [office365](https://github.com/PlaceOS/office365) - Microsoft Graph API wrapper
