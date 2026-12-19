@@ -443,6 +443,7 @@ described in [RFC 8032]
 ## ORM/ODM Extensions
  * [avram](https://github.com/luckyframework/avram) - A database wrapper for reading, writing, and migrating Postgres databases
  * [clear](https://github.com/anykeyh/clear) - ORM specialized to PostgreSQL only but with advanced features
+ * [cql](https://github.com/azutoolkit/cql) - Type-safe SQL query builder and ORM toolkit
  * [crecto](https://github.com/Crecto/crecto) - Database wrapper, based on Ecto
  * [granite](https://github.com/amberframework/granite) - ORM for Postgres, Mysql, Sqlite
  * [jennifer.cr](https://github.com/imdrasil/jennifer.cr) - Active Record pattern implementation with flexible query chainable builder and migration system
@@ -573,6 +574,7 @@ described in [RFC 8032]
 ## Web Frameworks
  * [amber](https://github.com/amberframework/amber) - Open source efficient and cohesive web application framework
  * [Athena](https://github.com/athena-framework/athena) - A web framework comprised of reusable, independent components
+ * [azu](https://github.com/azutoolkit/azu) - Web framework where each endpoint declares typed request and response contracts, with generated OpenAPI and server-rendered live components
  * [grip](https://github.com/grip-framework/grip) - The microframework for writing powerful web applications
  * [kemal](https://github.com/kemalcr/kemal) - Lightning Fast, Super Simple web framework. Inspired by Sinatra
  * [lucky](https://github.com/luckyframework/lucky) - Catch bugs early, forget about most performance issues, and spend more time on code instead of debugging and writing tests
