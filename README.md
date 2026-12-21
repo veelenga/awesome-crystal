@@ -577,7 +577,7 @@ described in [RFC 8032]
  * [kemal](https://github.com/kemalcr/kemal) - Lightning Fast, Super Simple web framework. Inspired by Sinatra
  * [lucky](https://github.com/luckyframework/lucky) - Catch bugs early, forget about most performance issues, and spend more time on code instead of debugging and writing tests
  * [marten](https://github.com/martenframework/marten) - A web framework that makes building web applications easy, productive, and fun
- * [runcobo](https://github.com/runcobo/runcobo) - An api framework with simple, intuitive and consistent DSL, using jbuilder to render json
+ * [runcobo](https://github.com/runcobo/runcobo) - Rails-style productivity at compiled speed: typed actions, Jbuilder views, Swagger UI from your code and type-safe SQL via sqlc
  * [Shivneri](https://github.com/ujjwalguptaofficial/shivneri) - Component based MVC web framework for crystal targeting good code structures, modularity & performance
  * [spider-gazelle](https://github.com/spider-gazelle/spider-gazelle) - A Rails esque web framework with a focus on speed and extensibility
 
