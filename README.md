@@ -217,6 +217,7 @@ described in [RFC 8032]
  * [json-schema](https://github.com/spider-gazelle/json-schema) - convert JSON serializable classes into a [JSON Schema](https://json-schema.org/) representation
  * [JSON::OnSteroids](https://github.com/anykeyh/json_on_steroids) - handle and mutate JSON document easily
  * [maxminddb.cr](https://github.com/delef/maxminddb.cr) - MaxMindDB reader
+ * [mime_magic.cr](https://github.com/Sija/mime_magic.cr) - MIME type detection in Crystal via file content
  * [toml.cr](https://github.com/crystal-community/toml.cr) - TOML parser
  * [toon-crystal](https://github.com/mamantoha/toon-crystal) - TOON (Token-Oriented Object Notation) parser
  * [XML](https://crystal-lang.org/api/XML.html) - parsing and generating XML documents (Crystal stdlib)
