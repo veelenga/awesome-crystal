@@ -85,7 +85,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
  * [CrOTP](https://github.com/philnash/crotp) - HOTP and TOTP implementation for two factor authentication
  * [crystal-linked-list](https://github.com/abvdasker/crystal-linked-list) - Implementation of Linked List
  * [crystaledge](https://github.com/unn4m3d/crystaledge) - A pure Vector Math library
- * [crystalg](https://github.com/tobyapi/crystalg) - A Generic Algorithm Library
+ * [crystalg](https://github.com/tobiasgsmollett/crystalg) - A Generic Algorithm Library
  * [crystalline](https://github.com/jtomschroeder/crystalline) - A collection of containers and algorithms
  * [csuuid](https://github.com/wyhaines/csuuid.cr) - A Chronologically Sortable UUID
  * [edits.cr](https://github.com/tcrouch/edits.cr) - Collection of edit distance algorithms
@@ -108,7 +108,6 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
  * [verhoeff](https://github.com/spider-gazelle/verhoeff) - Implementation of the Verhoeff checksum algorithm
 
 ## Blockchain
- * [Axentro](https://github.com/Axentro/Axentro) - A custom blockchain platform
  * [Cocol](https://github.com/cocol-project/cocol) - A minimal blockchain testbed
  * [secp256k1.cr](https://github.com/q9f/secp256k1.cr) - Elliptic curve used in the public-private-key cryptography
 
@@ -226,7 +225,7 @@ described in [RFC 8032]
 ## Data Generators
  * [faker](https://github.com/askn/faker) - A library for generating fake data
  * [hashids.cr](https://github.com/splattael/hashids.cr) - A library to generate YouTube-like ids from one or many numbers
- * [prime](https://github.com/wontruefree/prime) - A prime number generator
+ * [prime](https://github.com/jkthorne/prime) - A prime number generator
 
 ## Database Drivers/Clients
  * [couchdb.cr](https://github.com/TechMagister/couchdb.cr) - CouchDB client
@@ -253,7 +252,7 @@ described in [RFC 8032]
 ## Dependency Injection
  * [Athena Dependency Injection](https://github.com/athena-framework/dependency-injection) - Robust dependency injection service container framework
  * [Crystal-DI](https://github.com/funk-yourself/crystal-di) - Lightweight DI Container
- * [HardWire](https://github.com/jerometwell/hardwire) - A compile-time non-intrusive dependency injection system
+ * [HardWire](https://github.com/rwnx/hardwire) - A compile-time non-intrusive dependency injection system
  * [syringe](https://github.com/Bonemind/syringe) - A simple and basic dependency injection shard for crystal
 
 ## Email
@@ -284,8 +283,8 @@ described in [RFC 8032]
  * [graphql-crystal](https://github.com/ziprandom/graphql-crystal) - [GraphQL](http://graphql.org) implementation
  * [kemal-identity](https://github.com/urunsiyabend/kemal-identity) - Authentication and identity primitives with first-class Kemal integration
  * [kemal-session](https://github.com/kemalcr/kemal-session) - Session handler for Kemal
- * [mochi](https://github.com/awcrotwell/mochi) - Authentication shard inspired by Devise supporting: Authenticable, Confirmable, Invitable & more
- * [motion.cr](https://github.com/awcrotwell/motion.cr) - Object oriented frontend library for Amber
+ * [mochi](https://github.com/andrewc910/mochi) - Authentication shard inspired by Devise supporting: Authenticable, Confirmable, Invitable & more
+ * [motion.cr](https://github.com/andrewc910/motion.cr) - Object oriented frontend library for Amber
  * [multi-auth](https://github.com/msa7/multi_auth) - Standardized multi-provider OAuth2 authentication (inspired by omniauth)
  * [praetorian](https://github.com/ilanusse/praetorian) - Minimalist authorization library inspired by Pundit
  * [rbacr](https://github.com/systatum/rbacr) - Role-Based Access Control system with a clean, type-safe DSL for roles, privileges, and authorization logic
@@ -310,7 +309,6 @@ described in [RFC 8032]
  * [Ultimate GTK4 Crystal Guide](https://ultimate-gtk4-crystal-guide.geopjr.dev/) - Learn how to create premium GTK4 apps in Crystal
 
 ## HTML Builders
- * [blueprint](https://github.com/gunbolt/blueprint) - Write reusable and testable HTML templates in plain Crystal
  * [form_builder.cr](https://github.com/westonganger/form_builder.cr) - Dead simple HTML form builder for Crystal with built-in support for many popular UI libraries such as Bootstrap
  * [to_html](https://github.com/sbsoftware/to_html.cr) - The fastest HTML builder engine for Crystal
  * [Water](https://github.com/shootingfly/water) - A library for writing HTML in plain Crystal
@@ -545,10 +543,7 @@ described in [RFC 8032]
  * [awscr-s3](https://github.com/taylorfinnell/awscr-s3) - AWS S3 interface
  * [awscr-signer](https://github.com/taylorfinnell/awscr-signer) - Sign HTTP::Request objects and generate presigned post forms
  * [crystal-consul](https://github.com/rogerwelin/crystal-consul) - Consul API client
- * [crystal-darksky](https://github.com/sb89/crystal-darksky) - Wrapper for the [Dark Sky](https://darksky.net) API
- * [crystal-swapi](https://github.com/sb89/crystal-swapi) - Star Wars API (SWAPI) wrapper
  * [crystal_slack](https://github.com/manastech/crystal_slack) - A tool that parses Slack slash commands or send incoming web hooks
- * [GDAX](https://github.com/mccallofthewild/gdax) - GDAX REST and WebSocket API Wrapper with request signing
  * [gitlab.cr](https://github.com/icyleaf/gitlab.cr) - GitLab API wrapper
  * [google](https://github.com/PlaceOS/google) - Google API wrapper
  * [host_meta](https://github.com/toddsundsted/host_meta) - A Web Host Metadata (https://tools.ietf.org/html/rfc6415) client
