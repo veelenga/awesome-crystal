@@ -529,6 +529,7 @@ described in [RFC 8032]
  * [awscr-s3](https://github.com/taylorfinnell/awscr-s3) - AWS S3 interface
  * [awscr-signer](https://github.com/taylorfinnell/awscr-signer) - Sign HTTP::Request objects and generate presigned post forms
  * [crystal-consul](https://github.com/rogerwelin/crystal-consul) - Consul API client
+ * [crystal-openai](https://github.com/spider-gazelle/crystal-openai) - OpenAI API client
  * [crystal_slack](https://github.com/manastech/crystal_slack) - A tool that parses Slack slash commands or send incoming web hooks
  * [gitlab.cr](https://github.com/icyleaf/gitlab.cr) - GitLab API wrapper
  * [google](https://github.com/PlaceOS/google) - Google API wrapper
